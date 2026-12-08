@@ -1,0 +1,34 @@
+{
+  "version": "2026.12.0",
+  "source": {
+    "repository": "bitwarden/sdk-internal",
+    "sha": "29f91beeaebfce2ca8f9ff5da106c3ed0e3ff6cc",
+    "url": "https://github.com/bitwarden/sdk-internal/commit/29f91beeaebfce2ca8f9ff5da106c3ed0e3ff6cc"
+  },
+  "build": {
+    "run_id": 48032189627,
+    "url": "https://github.com/bitwarden/sdk-internal/actions/runs/48032189627"
+  },
+  "assets": [
+    {
+      "name": "bwac-linux-arm64.tar.gz",
+      "sha256": "8a32b42adac5924aeeb0014a0a5c5a50f4050742b90796cc9832d9e50638dd9b"
+    },
+    {
+      "name": "bwac-linux-x64.tar.gz",
+      "sha256": "ba0164b6a6367abba676313261fbbbf9c1579be863c88d966f9c22f67223f801"
+    },
+    {
+      "name": "bwac-windows-x64.zip",
+      "sha256": "af204f204914dfa64179e371ea3e7e77c4dbb0cff67dd3d61149ad857f9ef553"
+    },
+    {
+      "name": "install.sh",
+      "sha256": "d7de44ee3c9363bbc6db0d27d2a6cbcbcf4b670779913dc1b308a1545e7a0f8b"
+    },
+    {
+      "name": "install.ps1",
+      "sha256": "c97b3e6f1fad5b50b20c28c4ad7be899a1f5a377437b84615e0e709ce81f3ccf"
+    }
+  ]
+}
